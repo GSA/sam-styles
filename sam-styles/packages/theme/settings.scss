@@ -181,7 +181,7 @@ COMPONENT SETTINGS
 Values
 ----------------------------------------
 */
-    // color palettes (text)
+  // color palettes (text)
   $color-palettes: ("palette-color-state"),
 
   // .background-color
@@ -189,14 +189,14 @@ Values
 
   // .border-radius
   $border-radius-manual-values: (
-      "button": 5px,
-      "overlay": 6px,
-    ),
+    "button": 5px,
+    "overlay": 6px,
+  ),
 
   // .min-width
   $min-width-manual-values: (
-      "menu": 200px,
-    ),
+    "menu": 200px,
+  ),
 
   $margin-palettes: (
     "palette-units-em",
