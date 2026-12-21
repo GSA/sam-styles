@@ -51,7 +51,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.66.0",
     "@storybook/addon-links": "10.6.8",
     "@storybook/html": "10.6.8",
     "@storybook/html-vite": "10.6.8",
